@@ -3842,7 +3842,7 @@ const [processorExpanded, setProcessorExpanded] = useState(false);
 
   return (
   <>
-    <div className="flex flex-col md:flex-row gap-6 px-20 py-5">
+    <div className="flex flex-col md:flex-row gap-6 px-10 py-5">
       
 
 {/* Left Side - Filters */}

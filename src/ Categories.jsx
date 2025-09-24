@@ -84,9 +84,9 @@ export default function Categories() {
   const navigate = useNavigate();
 
   const categories = [
-    { img: "https://img-prd-pim.poorvika.com/pageimg/mobiles-and-accessories-cate.webp", path: "/categories_detail" },
+    { img: "https://img-prd-pim.poorvika.com/pageimg/mobiles-and-accessories-cate.webp", path:"/mobile_all" },
     { img: "https://img-prd-pim.poorvika.com/pageimg/laptops-tablets-w.webp", path: "/laptop" },
-    { img: "https://img-prd-pim.poorvika.com/pageimg/tv-audio.webp", path: "/tv_page" },
+    { img: "https://img-prd-pim.poorvika.com/pageimg/tv-audio.webp", path:"/mobile_all" },
     { img: "https://img-prd-pim.poorvika.com/pageimg/kitchen-appliances-w.webp", path: "/kitchan_page" },
     { img: "https://img-prd-pim.poorvika.com/pageimg/group-129-1-65dae6756bc34.webp", path: "/home_page" },
     { img: "https://img-prd-pim.poorvika.com/pageimg/group-130-65dae675cc510.webp", path: "/Smart_Page" },
